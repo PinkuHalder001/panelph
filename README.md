@@ -199,8 +199,12 @@ MIT — free for every researcher. See [LICENSE](LICENSE).
 
 ## ⚠️ Disclaimer
 
-PanelpH is a figure-assembly aid. Journal presets are guidance, not a
-guarantee of acceptance; always check the target journal's current figure
-guidelines, and verify final size, fonts, resolution and data integrity
-before submission. Sample/template figures are synthetic and contain no
-real research data.
+PanelpH is a figure-assembly aid provided as-is under the MIT licence,
+without warranty. Journal presets are guidance, not a guarantee of
+acceptance; always check the target journal's current figure guidelines,
+and verify final size, fonts, resolution and data integrity before
+submission. PanelpH is not affiliated with or endorsed by Nature, Science,
+Cell Press, The Lancet, NEJM, GraphPad Prism or any journal/publisher;
+journal names are used only to describe preset sizes/styles. Sample/template
+figures are synthetic and contain no real research data. You are responsible
+for the scientific content and integrity of your figures.
