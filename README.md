@@ -18,6 +18,23 @@ life-science researchers.
 
 ![PanelpH — publication panels](assets/banner.png)
 
+![PanelpH interface — docked editing bars above a multi-panel figure, journal/layout controls and template cards](assets/panelph-panels.png)
+*PanelpH interface (synthetic demo figure, not real data): paste or upload panels, arrange them with docked editing bars that never cover the figure, and export at journal size.*
+
+## 🖼️ Inside PanelpH
+
+![PanelpH main canvas with docked bars and a/b/c/d panels](assets/interface-main.png)
+*Main canvas: journal size, panels, layout, docked editing bars, equal spacing/grid, and a multi-panel figure with a/b/c/d labels.*
+
+![PanelpH templates section with figure cards](assets/interface-templates.png)
+*43 prebuilt templates: the actual figure is shown on every card, across transcriptomics, genomics, proteomics, metagenomics, multiomics, single-cell and clinical layouts.*
+
+![PanelpH crop and free placement](assets/interface-crop.png)
+*Crop and free placement: drag any image anywhere, crop freely with on-canvas handles or sliders — every panel independent.*
+
+![PanelpH export and privacy](assets/interface-export-privacy.png)
+*Export and privacy: TIFF/PNG/JPEG/PDF at 300/600/1200 dpi, batch export, effective-dpi warnings — and your figures never leave your computer.*
+
 Arranging multi-panel figures in PowerPoint or Illustrator is slow, costly,
 and journals reject figures with the wrong size, fonts or resolution.
 PanelpH gives every researcher — including those who cannot afford costly
