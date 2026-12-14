@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use PanelpH, please cite it as below."
+title: "PanelpH: Publication Panels for Bioinformatics and High-Impact Journals"
+type: software
+authors:
+  - family-names: "Halder"
+    given-names: "Pinku"
+    email: "pinkuhaldericm@gmail.com"
+version: 1.0.0
+date-released: 2026-12-14
+license: MIT
+repository-code: "https://github.com/PinkuHalder001/panelph"
+url: "https://PinkuHalder001.github.io/panelph/"
+abstract: "Free, private, offline multi-panel figure assembler for researchers: 33 journal presets, 43 templates, paste from PowerPoint, free placement and crop, editable labels, colourblind preview, TIFF/PNG/JPEG/PDF export to 1200 dpi. Your figures never leave your computer."
+keywords:
+  - bioinformatics
+  - scientific figures
+  - multi-panel figures
+  - publication
+  - privacy
+  - offline
