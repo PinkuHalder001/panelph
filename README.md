@@ -1,4 +1,4 @@
-# PanelpH <img src="assets/logo%20(1).png" align="right" height="150" alt="PanelpH logo" />
+# PanelpH <img src="assets/logo.svg" align="right" height="150" alt="PanelpH logo" />
 
 <!-- badges: start -->
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
